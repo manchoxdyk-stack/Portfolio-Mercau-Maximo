@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mercau Maximo Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="nav container">
+        <a href="#" class="nav__logo">MM</a>
+
+        <ul class="nav__list">
+            <li><a href="#inicio" class="nav__link active-link">Inicio</a></li>
+            <li><a href="#sobremi" class="nav__link">Sobre Mi</a></li>
+            <li><a href="#skills" class="nav__link">Skills</a></li>
+            <li><a href="#proyectos" class="nav__link">Proyectos</a></li>
+            <li><a href="#contacto" class="nav__link">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<section class="home section" id="inicio">
+    <div class="home__container container grid">
+        
+        <div class="home__data">
+            <h1 class="home__title">
+                Hola,<br>
+                Yo soy <span>Mercau Maximo</span><br>
+                Desarrollador de Software
+            </h1>
+
+            <a href="#contact" class="button">Contacto</a>
+        </div>
+
+        <div class="home__img">
+            <img src="img/profile.png" alt="Profile">
+        </div>
+
+    </div>
+</section>
+
+
+<section class="about section" id="sobremi">
+    <h2 class="section-title">Sobre Mi</h2>
+
+    <div class="about__container container">
+        <div class="about__img">
+            <img src="img/profile.png" alt="Profile">
+        </div>
+
+        <div class="about__data">
+            <h2 class="about__subtitle">Mi nombre es Mercau Maximo</h2>
+            <p class="about__text">
+                Actualmente estoy estudiando Desarrollo de Software en Mendoza. Soy una persona responsable y con muchas ganas de aprender. Me gusta mucho el desarrollo web, aunque también me interesa el desarrollo de videojuegos. En mi tiempo libre me gusta jugar videojuegos, escuchar música y salir a caminar.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<section class="skills-section" id="skills">
+    <h2 class="section-title">Skills</h2>
+    <p>Estas son mis skills.</p>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <img src="img/html.png" alt="HTML">
+            <h3>HTML</h3>
+            <div class="progress-bar">
+                <div class="progress html"></div>
+            </div>
+            <span>80%</span>
+        </div>
+
+        <div class="skill-card">
+            <img src="img/css.png" alt="CSS">
+            <h3>CSS</h3>
+            <div class="progress-bar">
+                <div class="progress css"></div>
+            </div>
+            <span>70%</span>
+        </div>
+
+        <div class="skill-card">
+            <img src="img/js.png" alt="JavaScript">
+            <h3>JavaScript</h3>
+            <div class="progress-bar">
+                <div class="progress js"></div>
+            </div>
+            <span>45%</span>
+        </div>
+
+        <div class="skill-card">
+            <img src="img/sql.png" alt="SQL">
+            <h3>SQL</h3>
+            <div class="progress-bar">
+                <div class="progress sql"></div>
+            </div>
+            <span>65%</span>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="projects-section" id="proyectos">
+    <h2 class="section-title">Proyectos</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <img src="img/mendotour.png" alt="Proyecto 1">
+            <h3>MendoTour</h3>
+            <p>Sitio Web turistico orientado a la promocion y difusion de los atractivos de la provincia de Mendoza.</p>
+            <div class="project-buttons">
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="img/teachmeup.png" alt="Proyecto 2">
+            <h3>Hackaton</h3>
+            <p>Evento de desarrollo de software en el que se creó una aplicación web.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="Contacto" id="contacto">
+    <h2 class="section-title">Contacto</h2>
+
+    <div class="contact__container container">
+        <form class="contact__form">
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <textarea rows="10" placeholder="Message"></textarea>
+            <button class="button">Send</button>
+        </form>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

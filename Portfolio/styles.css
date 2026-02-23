@@ -1,0 +1,264 @@
+:root {
+    --primary-color: #8b5cf6;
+    --dark-bg: #0f0f14;
+    --card-bg: #1a1a22;
+    --text-color: #ffffff;
+    --gray-text: #b3b3c3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: var(--dark-bg);
+    color: var(--text-color);
+}
+
+
+.section {
+    padding: 8rem 0 4rem;
+}
+
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    color: var(--primary-color);
+}
+
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 3rem;
+}
+
+.grid {
+    display: grid;
+    gap: 2rem;
+}
+
+
+
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-bottom: 8rem;
+}
+
+.home__container {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+}
+
+
+.home__data {
+    margin-left: -2rem;
+}
+
+.home__title {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    max-width: 600px;
+}
+
+.home__title span {
+    color: var(--primary-color);
+}
+
+.button {
+    display: inline-block;
+    background: var(--primary-color);
+    color: white;
+    padding: .75rem 2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: .3s;
+    margin-top: 1.5rem;
+}
+
+.button:hover {
+    background: #6d28d9;
+}
+
+
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 4rem;
+}
+
+.nav__list {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav__link {
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.nav__link:hover {
+    color: var(--primary-color);
+}
+
+
+
+.skills-section {
+    padding: 50px;
+    text-align: center;
+}
+
+.skills-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.skill-card {
+    background: linear-gradient(145deg, #111, #1c1c2b);
+    width: 260px;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s ease; 
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+}
+
+.skill-card img {
+    width: 70px;      
+    height: 70px;     
+    object-fit: contain; 
+    display: block;
+    margin: 0 auto 15px auto; /
+}
+
+.progress-bar {
+    background: #2a2a3d;
+    height: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    border-radius: 10px;
+}
+
+
+.html { width: 80%; background: #e44d26; }
+.css { width: 70%; background: #264de4; }
+.js { width: 45%; background: #f0db4f; }
+.sql { width: 65%; background: #00adb5; }
+
+.skill-card {
+    width: 250px;
+    min-height: 230px;
+}
+
+
+
+.projects-section {
+    padding: 80px 50px;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: linear-gradient(145deg, #111, #1c1c2b);
+    width: 320px;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+
+
+.contact__form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact__input {
+    padding: .8rem;
+    border-radius: 6px;
+    border: none;
+    background: var(--card-bg);
+    color: white;
+}
+
+.home__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.home__img {
+    display: flex;
+    justify-content: flex-end; 
+}
+
+.home__img img {
+    width: 500px;  
+    max-width: 100%;
+    border-radius: 20px;
+}
+
+
+.about__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+}
+
+.about__img {
+    display: flex;
+    justify-content: center;
+}
+
+.about__img img {
+    width: 300px;      
+    max-width: 100%;
+    border-radius: 20px;
+}
